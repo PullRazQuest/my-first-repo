@@ -176,12 +176,12 @@
     <div class="bg-white rounded-2xl border border-indigo-200 shadow-sm p-5">
       <p class="text-xs font-medium text-indigo-600 uppercase tracking-wide">Tremendous next ask</p>
       <p class="text-2xl font-semibold mt-1 text-indigo-700" id="kpiTremendousAsk">Q3 2027</p>
-      <p class="text-xs text-slate-400 mt-1">$2,500/quarter, ongoing</p>
+      <p class="text-xs text-slate-400 mt-1">$1,500, stepping to $1,550</p>
     </div>
     <div class="bg-white rounded-2xl border border-amber-200 shadow-sm p-5">
       <p class="text-xs font-medium text-amber-600 uppercase tracking-wide">Great Question next ask</p>
-      <p class="text-2xl font-semibold mt-1 text-amber-700" id="kpiGqAsk">Q3 2027</p>
-      <p class="text-xs text-slate-400 mt-1">$800/quarter, ongoing</p>
+      <p class="text-2xl font-semibold mt-1 text-amber-700" id="kpiGqAsk">Q2 2027</p>
+      <p class="text-xs text-slate-400 mt-1">Ad hoc, as spend requires</p>
     </div>
   </section>
 
@@ -226,14 +226,14 @@
   <section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
     <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
       <h3 class="text-base font-semibold text-slate-900 mb-1">Tremendous: funds in vs. spent</h3>
-      <p class="text-sm text-slate-500 mb-4">$14,000 initial, then $2,500/quarter ongoing from Q3 2027</p>
+      <p class="text-sm text-slate-500 mb-4">$16,000 initial, then $1,500/quarter from Q3 2027, stepping to $1,550 in Q4 (ends the year at $2,500)</p>
       <div style="position: relative; height: 260px;">
         <canvas id="tremendousChart" role="img" aria-label="Grouped bar chart of Tremendous funds in versus funds spent per quarter, Q3 2026 through Q4 2027."></canvas>
       </div>
     </div>
     <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
       <h3 class="text-base font-semibold text-slate-900 mb-1">Great Question: funds in vs. spent</h3>
-      <p class="text-sm text-slate-500 mb-4">$6,000 initial, then $800/quarter ongoing from Q3 2027</p>
+      <p class="text-sm text-slate-500 mb-4">$4,000 initial, then ad hoc top-ups from Q2 2027 to match spend</p>
       <div style="position: relative; height: 260px;">
         <canvas id="gqChart" role="img" aria-label="Grouped bar chart of Great Question funds in versus funds spent per quarter, Q3 2026 through Q4 2027."></canvas>
       </div>
@@ -246,22 +246,22 @@
       <li class="ml-6 relative">
         <span class="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-slate-400"></span>
         <p class="text-sm font-medium text-slate-900">Q3 2026 &mdash; $20,000 goes in</p>
-        <p class="text-sm text-slate-500">$14,000 Tremendous, $6,000 Great Question. Covers both pools through Q2 2027.</p>
-      </li>
-      <li class="ml-6 relative">
-        <span class="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-indigo-500"></span>
-        <p class="text-sm font-medium text-indigo-700">Q3 2027 &mdash; Tremendous moves to ongoing top-ups</p>
-        <p class="text-sm text-slate-500">$2,500/quarter holds the balance flat at $2,450 rather than drawing it down further.</p>
+        <p class="text-sm text-slate-500">$16,000 Tremendous, $4,000 Great Question. Tremendous's cushion comfortably covers FY27; Great Question's smaller reserve runs out around Q2 2027.</p>
       </li>
       <li class="ml-6 relative">
         <span class="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-amber-500"></span>
-        <p class="text-sm font-medium text-amber-700">Q3 2027 &mdash; Great Question moves to ongoing top-ups</p>
-        <p class="text-sm text-slate-500">$800/quarter eases the balance down slowly instead of letting it run dry.</p>
+        <p class="text-sm font-medium text-amber-700">Q2 2027 &mdash; Great Question shifts to ad hoc funding</p>
+        <p class="text-sm text-slate-500">Once the $4,000 reserve is spent, a $566 bridge plus $1,000/quarter after that covers spend as it happens rather than a pre-built cushion &mdash; holding the balance at $0, not negative.</p>
+      </li>
+      <li class="ml-6 relative">
+        <span class="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-indigo-500"></span>
+        <p class="text-sm font-medium text-indigo-700">Q3 2027 &mdash; Tremendous begins tapering its top-up</p>
+        <p class="text-sm text-slate-500">$1,500/quarter, stepping to $1,550 in Q4, is deliberately less than the $2,500 spent &mdash; the balance eases down instead of holding flat.</p>
       </li>
       <li class="ml-6 relative">
         <span class="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-slate-400"></span>
-        <p class="text-sm font-medium text-slate-900">Q4 2027 &mdash; both pools carry a stable buffer into 2028</p>
-        <p class="text-sm text-slate-500">Tremendous ends at $2,450, Great Question at $1,034. Neither pool hits zero or blocks upcoming work.</p>
+        <p class="text-sm font-medium text-slate-900">Q4 2027 &mdash; plan lands even</p>
+        <p class="text-sm text-slate-500">Tremendous ends the year at exactly $2,500 &mdash; one quarter's spend in reserve. Great Question ends at exactly $0, fully spent with nothing left over.</p>
       </li>
     </ol>
   </section>
@@ -270,9 +270,10 @@
     <p class="font-medium text-slate-700 mb-1">Method</p>
     <p>
       Balance each quarter equals the prior balance plus that quarter's funds in, minus that quarter's spend.
-      Q3 2026&ndash;Q2 2027 are actuals; Q3&ndash;Q4 2027 reflect the current funding plan of steady quarterly top-ups
-      to both pools, sized to keep a working buffer rather than draining to zero. Edit any cell above to
-      test a different plan &mdash; every chart and balance updates immediately.
+      Q3 2026&ndash;Q2 2027 are actuals; Q3&ndash;Q4 2027 reflect the current funding plan, tuned to land both pools at a
+      clean, even balance by year-end: Tremendous's top-up steps from $1,500 to $1,550/quarter, easing its balance
+      down to exactly $2,500; Great Question's $566 bridge plus $1,000/quarter after that lands its balance at exactly
+      $0. Edit any cell above to test a different plan &mdash; every chart and balance updates immediately.
     </p>
   </footer>
 
@@ -294,9 +295,9 @@
   // Current baseline plan: both pools shift to ongoing quarterly top-ups starting Q3 2027,
   // sized to hold a working buffer rather than draining to zero and blocking research.
   var defaults = {
-    tremendousIn: [14000, 0, 0, 0, 2500, 2500],
+    tremendousIn: [16000, 0, 0, 0, 1500, 1550],
     tremendousSpent: [4000, 2550, 2500, 2500, 2500, 2500],
-    gqIn: [6000, 0, 0, 0, 800, 800],
+    gqIn: [4000, 0, 0, 566, 1000, 1000],
     gqSpent: [816, 1750, 1000, 1000, 1000, 1000]
   };
 
